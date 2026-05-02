@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Golden Crust Bakery Gallery - See our beautiful cakes, pastries, and bakery interior.">
+    <title>Gallery | Golden Crust Bakery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar glass">
+        <a href="index.html" class="nav-brand">Golden Crust Bakery</a>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="gallery.html" class="active">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header -->
+    <header class="page-header reveal">
+        <h1>Gallery</h1>
+        <p>A glimpse into our bakery and creations.</p>
+    </header>
+
+    <!-- Gallery Section -->
+    <section class="gallery-page">
+        <div class="masonry-grid reveal">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1555507036-ab1f40ce88cb?auto=format&fit=crop&q=80&w=800" alt="Freshly baked croissants">
+                <div class="gallery-overlay">
+                    <span>Fresh Croissants</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&q=80&w=800" alt="Bakery Interior">
+                <div class="gallery-overlay">
+                    <span>Our Cozy Interior</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&q=80&w=800" alt="Chocolate Cake">
+                <div class="gallery-overlay">
+                    <span>Custom Cakes</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1495147466023-ac5c588e2e94?auto=format&fit=crop&q=80&w=800" alt="Coffee and Pastry">
+                <div class="gallery-overlay">
+                    <span>Morning Coffee</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&q=80&w=800" alt="Cinnamon Rolls">
+                <div class="gallery-overlay">
+                    <span>Warm Cinnamon Rolls</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1614707267537-b85aaf00c4b7?auto=format&fit=crop&q=80&w=800" alt="Red Velvet Cupcakes">
+                <div class="gallery-overlay">
+                    <span>Red Velvet Treats</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=800" alt="Artisan Bread">
+                <div class="gallery-overlay">
+                    <span>Artisan Bread Loaves</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&q=80&w=800" alt="Blueberry Cheesecake">
+                <div class="gallery-overlay">
+                    <span>Desserts</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Element -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img src="" alt="Popup Image" class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <!-- Footer -->
+    <footer class="glass">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>Golden Crust Bakery</h3>
+                <p>Freshly Baked Happiness Every Day. Your local artisan bakery in the heart of Colombo.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Our Menu</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Details</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 25 Flower Road, Colombo 07, Sri Lanka</p>
+                <p><i class="fas fa-phone"></i> +94 77 456 7890</p>
+                <p><i class="fas fa-envelope"></i> info@goldencrustbakery.com</p>
+            </div>
+            <div class="footer-col">
+                <h3>Opening Hours</h3>
+                <p>Monday – Sunday</p>
+                <p>7:00 AM – 9:00 PM</p>
+                <p>Dine-in, Takeaway & Delivery available.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Golden Crust Bakery. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="backToTop"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
